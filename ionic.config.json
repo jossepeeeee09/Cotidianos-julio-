@@ -1,0 +1,7 @@
+{
+  "name": "Rico",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
